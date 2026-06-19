@@ -1,0 +1,12 @@
+# Secrets + runtime state — never commit these
+config.env
+runs/
+logs/
+*.pid
+.DS_Store
+__pycache__/
+*.pyc
+
+# PM browser (Playwright MCP) artifacts that land in the repo root
+.playwright-mcp/
+/*.png
